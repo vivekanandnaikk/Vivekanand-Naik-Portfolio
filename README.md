@@ -1,4 +1,4 @@
-# Vivekanand Naik — Software Engineering Portfolio
+# Vivekanand Naik - Software Engineering Portfolio
 
 **Software engineering, embedded systems and automotive perception**
 
@@ -11,16 +11,6 @@
 ## Overview
 
 A React single-page portfolio for **Vivekanand Naik**, an Electronics and Communication Engineering graduate (2021–2025) and Software Engineer at Oneness InfraTech in Bangalore, India. It presents professional experience, education, technical skills, selected projects and contact links in a responsive, dark, engineering-inspired interface.
-
-## Preview
-
-There is no verified screenshot in the repository yet. To add a genuine preview, run the site locally or open the live portfolio, capture the page in a browser at a representative desktop viewport, and save the unaltered capture as `docs/portfolio-preview.png`. Then replace this note with:
-
-```markdown
-![Portfolio homepage](docs/portfolio-preview.png)
-```
-
-Do not use a mockup or an unrelated image as a screenshot.
 
 ## Features
 
