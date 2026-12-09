@@ -1,6 +1,6 @@
-# Vivekanand Naik - Software Engineering Portfolio
+# Vivekanand Naik - My Portfolio
 
-**Software engineering, embedded systems and automotive perception**
+**E&C Graduate | Software Engineer | Embedded Systems & ADAS | C, C++, Python | Automotive Software & Computer Vision**
 
 [![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev/)
