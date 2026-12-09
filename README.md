@@ -4,9 +4,9 @@
 
 [![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev/)
-[![Live portfolio](https://img.shields.io/badge/Live%20portfolio-Visit-a3e635?logo=vercel&logoColor=111111)](https://vivekanandnaik-portfolio.vercel.app/)
+[![Live portfolio](https://img.shields.io/badge/Live%20portfolio-Visit-a3e635?logo=vercel&logoColor=111111)](vivekanandnaik.vercel.app)
 
-[Open the live portfolio](https://vivekanandnaik-portfolio.vercel.app/) · [GitHub](https://github.com/vivekanandnaikk) · [LinkedIn](https://www.linkedin.com/in/vivekanand-naik)
+[Open the live portfolio](vivekanandnaik.vercel.app) · [GitHub](https://github.com/vivekanandnaikk) · [LinkedIn](https://www.linkedin.com/in/vivekanand-naik)
 
 ## Overview
 
